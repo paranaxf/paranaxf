@@ -10,7 +10,7 @@
 
 Estudo **Ciência de Dados no Senac Nações Unidas** (2º ano). Gosto de pegar uma base pública grande, fazer as perguntas certas e entregar a resposta num **dashboard que qualquer pessoa consegue usar**.
 
-O caminho que mais faço: baixar dados abertos (TSE, ANTT), tratar em **Python + Pandas** no **Jupyter**, guardar e consultar em **SQLite**, e publicar em **Streamlit** com gráficos em **Plotly**. Também uso IA no fluxo de trabalho, e criei um método próprio pra organizar projetos feitos com ela (o Palácio da Memória, ali embaixo).
+O caminho que mais faço: baixar dados abertos (TSE, ANTT), tratar em **Python + Pandas** no **Jupyter**, guardar e consultar em **SQLite** e publicar em **Streamlit** com gráficos em **Plotly**. Também construo sites com **React + TypeScript** e trabalho lado a lado com IA, usando um método próprio pra organizar os projetos (o Palácio da Memória, ali embaixo).
 
 Próximo passo: **Machine Learning**.
 
@@ -25,19 +25,21 @@ Próximo passo: **Machine Learning**.
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
 
-**Automação & Ferramentas**
+**Web**
 <br>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 
-**Também já usei**
+**Ferramentas**
 <br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 
 ---
 
@@ -52,15 +54,22 @@ Dashboard com os dados abertos do **TSE**: quais estados concentram mais eleitor
 
 `Python` `Pandas` `Plotly` `Streamlit` `GitHub Actions`
 
-#### 🚌 [Dashboard de Transporte](https://github.com/paranaxf/Dashboard-streamlit)
-Painel interativo sobre o transporte rodoviário de passageiros no Brasil, com dados abertos da **ANTT**. Feito em grupo.
+#### 🚇 [AccessMetro SP](https://acessometro.vercel.app) · [código](https://github.com/marianaarrudaavanco-ux/acesso-)
+Site de acessibilidade no **metrô e nos trens de São Paulo**: status das linhas, recursos de cada estação (elevador, banheiro, rampa, piso tátil), mapa e **relatos de problemas feitos pelos próprios usuários**, no estilo Waze. Projeto de outra turma do Senac em que entrei como colaborador: reescrevemos o site do zero em React + TypeScript.
 
-`Python` `Pandas` `Plotly` `Streamlit`
+`React` `TypeScript` `Vite` `Vercel`
+
+#### 🥗 Senac Fit
+Projeto de ano do Senac sobre **obesidade infantil**, sedentarismo e alimentação equilibrada, feito em equipe de 5 (Ciência de Dados, IoT e Multimídia). Fiquei com o site: refiz do zero, com área de artigos e uma aba de **Dúvidas anônimas** em que visitantes perguntam e respondem.
+
+`React` `Supabase` `Vercel`
 
 #### 🏛️ Palácio da Memória
-Método que criei para projetos feitos com IA não perderem contexto quando a conversa fica longa. O projeto vira uma estrutura de pastas numeradas ("alas") com regras para qualquer IA (`AGENTS.md`), um mapa, um painel de status e registros de **decisões, erros e diário**, cada um com seu motivo. A IA lê só o caminho até a tarefa, não o projeto inteiro. Funciona com Claude, ChatGPT, Codex e outras.
+Método que criei para projetos feitos com IA não perderem contexto quando a conversa fica longa. O projeto vira pastas numeradas fixas ("alas"), com regras para qualquer IA (`AGENTS.md`), um mapa, um painel de status e registros de **decisões, erros e diário**, cada um com o porquê. A IA lê só o caminho até a tarefa, não o projeto inteiro.
 
-`Markdown` `Python` `Organização de projetos com IA`
+O repositório do [AccessMetro SP](https://github.com/marianaarrudaavanco-ux/acesso-) é organizado assim, se quiser ver na prática.
+
+`Markdown` `Claude Code` `Obsidian`
 
 ---
 
@@ -68,20 +77,12 @@ Método que criei para projetos feitos com IA não perderem contexto quando a co
 
 | Projeto | O que é |
 |---|---|
-| [**Senac Fit**](https://senac-fit.vercel.app) | Projeto em grupo sobre obesidade infantil; fiquei com a parte de dados: pesquisa, estatísticas, gráficos e indicadores |
-| **FiveM Discord Manager** *(em desenvolvimento)* | Bot modular + painel web para servidor FiveM, com tickets e atendimento por IA · Python, FastAPI, PostgreSQL, React, Docker |
+| [**Dashboard de Transporte**](https://github.com/paranaxf/Dashboard-streamlit) | Painel interativo sobre transporte rodoviário de passageiros, com dados abertos da ANTT. Feito em grupo · Python, Pandas, Plotly, Streamlit |
+| **Sonora** *(experimento, pausado)* | Player de música pessoal inspirado no Spotify, para estudar como um app desse tamanho é construído por dentro |
 
 ### 📚 Estudando agora
 
 Machine Learning · Estatística aplicada · Automação de pipelines de dados
-
-<!--
-### 📊 Estatísticas (descomente quando tiver mais commits)
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=paranaxf&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paranaxf&layout=compact&theme=transparent&hide_border=true" />
-</p>
--->
 
 <!-- Quando o LinkedIn estiver pronto, adicione este badge lá em cima:
 <a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
