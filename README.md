@@ -68,7 +68,7 @@ Método que criei para projetos feitos com IA não perderem contexto quando a co
 
 | Projeto | O que é |
 |---|---|
-| [**Senac Fit**](https://kidfit-community.lovable.app) | Projeto em grupo sobre obesidade infantil; fiquei com a parte de dados: pesquisa, estatísticas, gráficos e indicadores |
+| [**Senac Fit**](https://senac-fit.vercel.app) | Projeto em grupo sobre obesidade infantil; fiquei com a parte de dados: pesquisa, estatísticas, gráficos e indicadores |
 | **FiveM Discord Manager** *(em desenvolvimento)* | Bot modular + painel web para servidor FiveM, com tickets e atendimento por IA · Python, FastAPI, PostgreSQL, React, Docker |
 
 ### 📚 Estudando agora
